@@ -1,0 +1,33 @@
+{
+    "total_students": 10000,
+    "total_countries": 13,
+    "top_3": [
+        [
+            "Canada",
+            792
+        ],
+        [
+            "India",
+            792
+        ],
+        [
+            "Bangladesh",
+            789
+        ]
+    ],
+    "all_countries": {
+        "Canada": 792,
+        "India": 792,
+        "Bangladesh": 789,
+        "UK": 788,
+        "Netherlands": 785,
+        "Brazil": 780,
+        "Japan": 775,
+        "South Korea": 772,
+        "France": 751,
+        "USA": 748,
+        "Italy": 748,
+        "Germany": 742,
+        "Australia": 738
+    }
+}
